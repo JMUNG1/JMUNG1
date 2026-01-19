@@ -1,5 +1,5 @@
 ## ✨ Park Seeun
-> 🏫 Sookmyung Women's University IT engineering
+> 🏫 Sookmyung Women's University IT Engineering
 >  <br/>
 >  🪄 Frontend Developer
 
@@ -37,7 +37,7 @@
 
 ---
 
-### 💻 My projects 
+### 💻 My Projects 
 | 기간 | 프로젝트 | 기술 | 수상 | 바로보기 |
 |---|---|---|---|---|
 | 2025.11<br>- 2025.12 | 저속 노화 도우미 서비스 **SlowFlow**| React, TypeScript | |[SlowFlow](https://github.com/Likelion-final-SlowFlow/SlowFlow-FE)|
@@ -57,7 +57,7 @@
 
 ---
 
-### 🔥 My experience
+### 🔥 My Experience
 - ✨ 2024 메타버스 개발자 경진대회 참여
 - 🔥 2025 멋쟁이사자처럼 여대 연합 해커톤 HERETHON 참여
 - 🔥 2025 멋쟁이사자처럼 대학 13th HACKATHON 참여
